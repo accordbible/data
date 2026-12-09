@@ -132,11 +132,11 @@ awk -F'\t' \
     text = $4
     for (i = 5; i <= NF; i++) text = text "\t" $i
     # strip all HTML tags (e.g. <en id="wh1">In</en> -> In, <br/>, ...),
-    # ULT-style {...} implied-word marks, and [...] / [[...]] text-critical
-    # brackets (phonon rejects bracketed text with "input has no text to speak"),
-    # then decode basic entities
+    # ULT-style {...} implied-word marks, [...] / [[...]] text-critical
+    # brackets, and * / * * * section-break dinkuses (phonon rejects them
+    # with "input has no text to speak"), then decode basic entities
     gsub(/<[^>]*>/, "", text)
-    gsub(/[][{}]/, "", text)
+    gsub(/[][{}*]/, "", text)
     gsub(/&lt;/, "", text)
     gsub(/&gt;/, "", text)
     gsub(/&quot;/, "\"", text)
@@ -152,6 +152,15 @@ awk -F'\t' \
     # after sentence-ending punctuation (? / ! / .) a trailing dash forms an
     # empty chunk that phonon rejects with "input has no text to speak"
     sub(/([[:space:]]|—|–|―|-)+$/, "", text)
+    # collapse space between sentence-ending punctuation and a closing quote or
+    # paren (e.g. "blood? ”" -> "blood?”"); otherwise phonon splits on "? " and
+    # rejects the trailing quote as an empty chunk
+    while (match(text, /[.?!][[:space:]]+(”|’|"|\047|\))/)) {
+      p = substr(text, RSTART, 1)
+      m = substr(text, RSTART, RLENGTH)
+      sub(/^[.?!][[:space:]]+/, "", m)
+      text = substr(text, 1, RSTART - 1) p m substr(text, RSTART + RLENGTH)
+    }
     gsub(/ +/, " ", text)
     sub(/^ +/, "", text)
     sub(/ +$/, "", text)
