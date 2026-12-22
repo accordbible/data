@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Shared edge-tts batch runner for verse-by-verse MP3 Bible audio.
 
-Output layout matches /home/eliran/biblemate/data/audio/bibles/NET:
+Output layout matches /home/eliran/accordbible/data/audio/bibles/NET:
   <output_root>/<BIBLE>/default/<book>_<chapter>/<BIBLE>_<book>_<chapter>_<verse>.mp3
 
 Resume / atomic-write guarantees:
@@ -35,9 +35,9 @@ except ModuleNotFoundError:
             os.execv(str(_candidate), [str(_candidate), *sys.argv])
     raise
 
-DEFAULT_BIBLES_DIR = Path.home() / "biblemate" / "data" / "bibles"
+DEFAULT_BIBLES_DIR = Path.home() / "accordbible" / "data" / "bibles"
 DEFAULT_CSV_DIR = Path.home() / "dev" / "LXX-Rahlfs-1935" / "19_LXX_audio"
-DEFAULT_OUTPUT_ROOT = Path.home() / "biblemate" / "data" / "audio" / "bibles"
+DEFAULT_OUTPUT_ROOT = Path.home() / "accordbible" / "data" / "audio" / "bibles"
 
 _TAG_RE = re.compile(r"<[^>]*>")
 _BRACE_RE = re.compile(r"[{}]")

@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 #
 # build_audio.sh — generate verse-by-verse MP3 audio, reproducing the folder
-# structure and naming convention of $HOME/biblemate/data/audio/bibles/NET:
+# structure and naming convention of $HOME/accordbible/data/audio/bibles/NET:
 #
 #   <BIBLE>/default/<book>_<chapter>/<BIBLE>_<book>_<chapter>_<verse>.mp3
 #
 # Verse text is read from the VersesPlain table of the SQLite bible database
-# $HOME/biblemate/data/bibles/<BIBLE>.bible (e.g. ULT.bible); if that
+# $HOME/accordbible/data/bibles/<BIBLE>.bible (e.g. ULT.bible); if that
 # table does not exist, the script falls back to the plain Verses table.
 # All HTML tags (e.g. <en id="...">...</en>) and {...} implied-word marks are
 # stripped from the verse text before it is passed to the speech engine. If no
@@ -45,9 +45,9 @@ WORKERS="${WORKERS:-3}"
 RETRY="${RETRY:-2}"
 TTS_TIMEOUT="${TTS_TIMEOUT:-180}"
 LIMIT="${LIMIT:-0}"
-BIBLES_DIR="${BIBLES_DIR:-$HOME/biblemate/data/bibles}"
+BIBLES_DIR="${BIBLES_DIR:-$HOME/accordbible/data/bibles}"
 CSV_DIR="${CSV_DIR:-$HOME/dev/LXX-Rahlfs-1935/19_LXX_audio}"
-AUDIO_ROOT="${AUDIO_ROOT:-$HOME/biblemate/data/audio/bibles}"
+AUDIO_ROOT="${AUDIO_ROOT:-$HOME/accordbible/data/audio/bibles}"
 
 BIBLE="${1:?Usage: $0 BIBLE [start_book] [end_book]}"
 START_BOOK="${2:-0}"

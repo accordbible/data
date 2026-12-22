@@ -2,9 +2,9 @@
 """Shared edge-tts runner for word-level and lexeme-level MP3 Bible audio.
 
 Reads `Word` and `Lexeme` from the `morphology` table in:
-  $HOME/biblemate/data/morphology.sqlite
+  $HOME/accordbible/data/morphology.sqlite
 
-Output structure matches $HOME/biblemate/data/audio/bibles/BHS5:
+Output structure matches $HOME/accordbible/data/audio/bibles/BHS5:
   <output_root>/<bible_name>/default/<book>_<chapter>/<bible_name>_<book>_<chapter>_<verse>_<word_id>.mp3
   <output_root>/<bible_name>/default/<book>_<chapter>/lex_<bible_name>_<book>_<chapter>_<verse>_<word_id>.mp3
 
@@ -40,8 +40,8 @@ except ModuleNotFoundError:
     raise
 
 SCRIPT_DIR = Path(__file__).resolve().parent
-DEFAULT_DB = Path.home() / "biblemate" / "data" / "morphology.sqlite"
-DEFAULT_OUTPUT_ROOT = Path.home() / "biblemate" / "data" / "audio" / "bibles"
+DEFAULT_DB = Path.home() / "accordbible" / "data" / "morphology.sqlite"
+DEFAULT_OUTPUT_ROOT = Path.home() / "accordbible" / "data" / "audio" / "bibles"
 DEFAULT_CACHE_DIR = SCRIPT_DIR / ".word_cache_edge"
 
 

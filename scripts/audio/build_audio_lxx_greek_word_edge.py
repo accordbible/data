@@ -1,9 +1,9 @@
 #!/usr/bin/env python3
 """Generate resumable LXX Greek word & lexeme MP3 audio (LXX / LXX-a) using edge-tts.
 
-Reads `Word`, `Lexeme`, and `Source` from $HOME/biblemate/data/morphologyLXX.sqlite:
-  - main      -> $HOME/biblemate/data/audio/bibles/LXX/default/<book>_<chapter>/
-  - alternate -> $HOME/biblemate/data/audio/bibles/LXX-a/default/<book>_<chapter>/
+Reads `Word`, `Lexeme`, and `Source` from $HOME/accordbible/data/morphologyLXX.sqlite:
+  - main      -> $HOME/accordbible/data/audio/bibles/LXX/default/<book>_<chapter>/
+  - alternate -> $HOME/accordbible/data/audio/bibles/LXX-a/default/<book>_<chapter>/
 """
 
 import argparse
@@ -14,7 +14,7 @@ from _edge_word_common import run_cli
 from build_audio_greek_edge import polytonic_to_monotonic
 from build_audio_greek_word_edge import _archaic_fallback
 
-DEFAULT_LXX_DB = Path.home() / "biblemate" / "data" / "morphologyLXX.sqlite"
+DEFAULT_LXX_DB = Path.home() / "accordbible" / "data" / "morphologyLXX.sqlite"
 DEFAULT_BOOK_RANGE = (1, 999)
 DEFAULT_VOICE = "el-GR-NestorasNeural"
 VOICE_EXAMPLES = "el-GR-NestorasNeural, el-GR-AthinaNeural"

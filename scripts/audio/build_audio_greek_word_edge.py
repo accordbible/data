@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate resumable Greek word & lexeme MP3 audio (OGNT) using edge-tts.
 
-Reads `Word` and `Lexeme` (books 40..66) from $HOME/biblemate/data/morphology.sqlite
-and writes to $HOME/biblemate/data/audio/bibles/OGNT/default/<book>_<chapter>/.
+Reads `Word` and `Lexeme` (books 40..66) from $HOME/accordbible/data/morphology.sqlite
+and writes to $HOME/accordbible/data/audio/bibles/OGNT/default/<book>_<chapter>/.
 """
 
 import argparse

@@ -2,12 +2,12 @@
 #
 # build_audio_ekho.sh — Cantonese or Mandarin verse-by-verse MP3 audio via Ekho TTS.
 #
-# Layout and naming match $HOME/biblemate/data/audio/bibles/NET:
+# Layout and naming match $HOME/accordbible/data/audio/bibles/NET:
 #
 #   <BIBLE>/default/<book>_<chapter>/<BIBLE>_<book>_<chapter>_<verse>.mp3
 #
 # Verse text source (same rules as build_audio.sh):
-#   $HOME/biblemate/data/bibles/<BIBLE>.bible  (SQLite: VersesPlain
+#   $HOME/accordbible/data/bibles/<BIBLE>.bible  (SQLite: VersesPlain
 #   table, falling back to the Verses table), else <CSV_DIR>/<BIBLE>.csv
 # Only non-empty, tag-stripped, single-line text is sent to the engine.
 #
@@ -47,9 +47,9 @@ WORKERS="${WORKERS:-4}"
 RETRY="${RETRY:-2}"
 LIMIT="${LIMIT:-0}"
 EKHO_BIN="${EKHO_BIN:-ekho}"
-BIBLES_DIR="${BIBLES_DIR:-$HOME/biblemate/data/bibles}"
+BIBLES_DIR="${BIBLES_DIR:-$HOME/accordbible/data/bibles}"
 CSV_DIR="${CSV_DIR:-$HOME/dev/LXX-Rahlfs-1935/19_LXX_audio}"
-AUDIO_ROOT="${AUDIO_ROOT:-$HOME/biblemate/data/audio/bibles}"
+AUDIO_ROOT="${AUDIO_ROOT:-$HOME/accordbible/data/audio/bibles}"
 
 BIBLE="${1:?Usage: $0 BIBLE [start_book] [end_book]}"
 START_BOOK="${2:-0}"

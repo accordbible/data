@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
 """Generate resumable Hebrew word & lexeme MP3 audio (BHS5) using edge-tts.
 
-Reads `Word` and `Lexeme` (books 1..39) from $HOME/biblemate/data/morphology.sqlite
-and writes to $HOME/biblemate/data/audio/bibles/BHS5/default/<book>_<chapter>/.
+Reads `Word` and `Lexeme` (books 1..39) from $HOME/accordbible/data/morphology.sqlite
+and writes to $HOME/accordbible/data/audio/bibles/BHS5/default/<book>_<chapter>/.
 """
 
 import re

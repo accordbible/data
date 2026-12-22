@@ -3,12 +3,12 @@
 # build_audio_canto.sh — Cantonese verse-by-verse MP3 audio via the local
 # cantonese.dev TTS server (GGUF, ggk runtime, OpenAI-compatible speech API).
 #
-# Layout and naming match /Users/admin/biblemate/data/audio/bibles/NET:
+# Layout and naming match /Users/admin/accordbible/data/audio/bibles/NET:
 #
 #   <BIBLE>/default/<book>_<chapter>/<BIBLE>_<book>_<chapter>_<verse>.mp3
 #
 # Verse text source (same rules as build_audio.sh):
-#   /Users/admin/biblemate/data/bibles/<BIBLE>.bible  (SQLite: VersesPlain
+#   /Users/admin/accordbible/data/bibles/<BIBLE>.bible  (SQLite: VersesPlain
 #   table, falling back to the Verses table), else <CSV_DIR>/<BIBLE>.csv
 # Only non-empty, tag-stripped, single-line text is sent to the engine.
 #
@@ -59,9 +59,9 @@ WORKERS="${WORKERS:-2}"
 RETRY="${RETRY:-2}"
 TTS_TIMEOUT="${TTS_TIMEOUT:-600}"
 LIMIT="${LIMIT:-0}"
-BIBLES_DIR="${BIBLES_DIR:-$HOME/biblemate/data/bibles}"
+BIBLES_DIR="${BIBLES_DIR:-$HOME/accordbible/data/bibles}"
 CSV_DIR="${CSV_DIR:-$HOME/dev/LXX-Rahlfs-1935/19_LXX_audio}"
-AUDIO_ROOT="${AUDIO_ROOT:-$HOME/biblemate/data/audio/bibles}"
+AUDIO_ROOT="${AUDIO_ROOT:-$HOME/accordbible/data/audio/bibles}"
 
 BIBLE="${1:?Usage: $0 BIBLE [start_book] [end_book]}"
 START_BOOK="${2:-0}"

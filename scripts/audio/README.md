@@ -10,7 +10,7 @@ Every script reads one bible/book range and writes one MP3 per verse:
 <AUDIO_ROOT>/<BIBLE>/default/<book>_<chapter>/<BIBLE>_<book>_<chapter>_<verse>.mp3
 ```
 
-Example: `/Users/admin/biblemate/data/audio/bibles/CUV/default/1_1/CUV_1_1_3.mp3`.
+Example: `/Users/admin/accordbible/data/audio/bibles/CUV/default/1_1/CUV_1_1_3.mp3`.
 A `README.md` is written into each `<BIBLE>/default/` folder. This mirrors the
 layout of the NET audio collection.
 
@@ -18,7 +18,7 @@ layout of the NET audio collection.
 
 For a given bible NAME, the first available source is used:
 
-1. `/Users/admin/biblemate/data/bibles/<NAME>.bible` — SQLite database
+1. `/Users/admin/accordbible/data/bibles/<NAME>.bible` — SQLite database
    (`VersesPlain` table; if absent, the `Verses` table). Both `others/`
    subfolders can be reached with `BIBLES_DIR=.../data/bibles/others`.
 2. `19_LXX_audio/<NAME>.csv` — tab-separated CSV fallback
@@ -287,15 +287,15 @@ if `edge_tts` is not in your default `python3`.
 
 # Greek (default voice: el-GR-NestorasNeural; polytonic->monotonic normalized by default)
 ./build_audio_greek_edge.py OGNT 40 66
-./build_audio_greek_edge.py LXX --bibles-dir "$HOME/biblemate/data/bibles/others" --voice el-GR-AthinaNeural --limit 2
+./build_audio_greek_edge.py LXX --bibles-dir "$HOME/accordbible/data/bibles/others" --voice el-GR-AthinaNeural --limit 2
 
-# Word & lexeme audio from $HOME/biblemate/data/morphology.sqlite (deduplicated via .word_cache_edge/)
-./build_audio_hebrew_word_edge.py          # OT books 1..39 -> $HOME/biblemate/data/audio/bibles/BHS5
-./build_audio_greek_word_edge.py           # NT books 40..66 -> $HOME/biblemate/data/audio/bibles/OGNT
+# Word & lexeme audio from $HOME/accordbible/data/morphology.sqlite (deduplicated via .word_cache_edge/)
+./build_audio_hebrew_word_edge.py          # OT books 1..39 -> $HOME/accordbible/data/audio/bibles/BHS5
+./build_audio_greek_word_edge.py           # NT books 40..66 -> $HOME/accordbible/data/audio/bibles/OGNT
 ./build_audio_hebrew_word_edge.py 1 1 --dry-run
 ./build_audio_greek_word_edge.py 40 40 --limit 5 --rate -15%
 
-# LXX word & lexeme audio from $HOME/biblemate/data/morphologyLXX.sqlite (main -> LXX, alternate -> LXX-a)
+# LXX word & lexeme audio from $HOME/accordbible/data/morphologyLXX.sqlite (main -> LXX, alternate -> LXX-a)
 ./build_audio_lxx_greek_word_edge.py
 ./build_audio_lxx_greek_word_edge.py --only main --dry-run
 ./build_audio_lxx_greek_word_edge.py --only alternate --limit 5
@@ -372,9 +372,9 @@ Two engines writing the same bible clash on file names; separate them with
 `AUDIO_ROOT`:
 
 ```bash
-AUDIO_ROOT=/Users/admin/biblemate/data/audio/canto-gguf ./build_audio_canto.sh CUV 1 2
-AUDIO_ROOT=/Users/admin/biblemate/data/audio/canto-onnx ./build_audio_canto_tts.sh CUV 1 2
-AUDIO_ROOT=/Users/admin/biblemate/data/audio/mambo ./build_audio_mambo.sh OHGB 1 2
+AUDIO_ROOT=/Users/admin/accordbible/data/audio/canto-gguf ./build_audio_canto.sh CUV 1 2
+AUDIO_ROOT=/Users/admin/accordbible/data/audio/canto-onnx ./build_audio_canto_tts.sh CUV 1 2
+AUDIO_ROOT=/Users/admin/accordbible/data/audio/mambo ./build_audio_mambo.sh OHGB 1 2
 ```
 
 ## 8. Troubleshooting
