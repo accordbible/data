@@ -1,0 +1,238 @@
+{
+  "audio": [
+    {
+      "label": "Bible Podcast (English)",
+      "module": "Podcast",
+      "repo": "eliranwong/biblematedata-podcast",
+      "folder": ""
+    },
+    {
+      "label": "ABT-LXX (American accent; verse-by-verse)",
+      "module": "ABT-LXX",
+      "repo": "accordbible/MP3-AmericanAccent-ABT-LXX",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX (British accent; verse-by-verse)",
+      "module": "ABT-LXX",
+      "repo": "accordbible/MP3-BritishAccent-ABT-LXX",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-L (American accent; verse-by-verse)",
+      "module": "ABT-LXX-L",
+      "repo": "accordbible/MP3-AmericanAccent-ABT-LXX-L",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-L (British accent; verse-by-verse)",
+      "module": "ABT-LXX-L",
+      "repo": "accordbible/MP3-BritishAccent-ABT-LXX-L",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-L-a (American accent; verse-by-verse)",
+      "module": "ABT-LXX-L-a",
+      "repo": "accordbible/MP3-AmericanAccent-ABT-LXX-L-a",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-L-a (British accent; verse-by-verse)",
+      "module": "ABT-LXX-L-a",
+      "repo": "accordbible/MP3-BritishAccent-ABT-LXX-L-a",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-SC (Mandarin; verse-by-verse)",
+      "module": "ABT-LXX-SC",
+      "repo": "accordbible/MP3-Mandarin-ABT-LXX-SC",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-SC-a (Mandarin; verse-by-verse)",
+      "module": "ABT-LXX-SC-a",
+      "repo": "accordbible/MP3-Mandarin-ABT-LXX-SC-a",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-TC (Cantonese; verse-by-verse)",
+      "module": "ABT-LXX-TC",
+      "repo": "accordbible/MP3-Cantonese-ABT-LXX-TC",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-TC (Mandarin; verse-by-verse)",
+      "module": "ABT-LXX-TC",
+      "repo": "accordbible/MP3-Mandarin-ABT-LXX-TC",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-TC-a (Cantonese; verse-by-verse)",
+      "module": "ABT-LXX-TC-a",
+      "repo": "accordbible/MP3-Cantonese-ABT-LXX-TC-a",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-TC-a (Mandarin; verse-by-verse)",
+      "module": "ABT-LXX-TC-a",
+      "repo": "accordbible/MP3-Mandarin-ABT-LXX-TC-a",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-a (American accent; verse-by-verse)",
+      "module": "ABT-LXX-a",
+      "repo": "accordbible/MP3-AmericanAccent-ABT-LXX-a",
+      "folder": "default"
+    },
+    {
+      "label": "ABT-LXX-a (British accent; verse-by-verse)",
+      "module": "ABT-LXX-a",
+      "repo": "accordbible/MP3-BritishAccent-ABT-LXX-a",
+      "folder": "default"
+    },
+    {
+      "label": "AGNT (Greek; word-by-word)",
+      "module": "AGNT",
+      "repo": "accordbible/MP3-Greek-AGNT",
+      "folder": "default"
+    },
+    {
+      "label": "AHB (Hebrew; word-by-word)",
+      "module": "AHB",
+      "repo": "accordbible/MP3-Hebrew-AHB",
+      "folder": "default"
+    },
+    {
+      "label": "AHGB (Hebrew & Greek; verse-by-verse)",
+      "module": "AHGB",
+      "repo": "accordbible/MP3-HebrewGreek-AHGB",
+      "folder": "default"
+    },
+    {
+      "label": "ARLXX (Greek; verse-by-verse + word-by-word)",
+      "module": "ARLXX",
+      "repo": "accordbible/MP3-Greek-ARLXX",
+      "folder": "default"
+    },
+    {
+      "label": "ARLXX-a (Greek; verse-by-verse + word-by-word)",
+      "module": "ARLXX-a",
+      "repo": "accordbible/MP3-Greek-ARLXX-a",
+      "folder": "default"
+    },
+    {
+      "label": "ASV (American accent; verse-by-verse)",
+      "module": "ASV",
+      "repo": "accordbible/MP3-AmericanAccent-ASV",
+      "folder": "default"
+    },
+    {
+      "label": "ASV (British accent; verse-by-verse)",
+      "module": "ASV",
+      "repo": "accordbible/MP3-BritishAccent-ASV",
+      "folder": "default"
+    },
+    {
+      "label": "BSB (American accent; verse-by-verse)",
+      "module": "BSB",
+      "repo": "accordbible/MP3-AmericanAccent-BSB",
+      "folder": "default"
+    },
+    {
+      "label": "BSB (British accent; verse-by-verse)",
+      "module": "BSB",
+      "repo": "accordbible/MP3-BritishAccent-BSB",
+      "folder": "default"
+    },
+    {
+      "label": "CUV (Cantonese; verse-by-verse)",
+      "module": "CUV",
+      "repo": "accordbible/MP3-Cantonese-CUV",
+      "folder": "default"
+    },
+    {
+      "label": "CUV (Mandarin; verse-by-verse)",
+      "module": "CUV",
+      "repo": "accordbible/MP3-Mandarin-CUV",
+      "folder": "default"
+    },
+    {
+      "label": "CUVs (Mandarin; verse-by-verse)",
+      "module": "CUVs",
+      "repo": "accordbible/MP3-Mandarin-CUVs",
+      "folder": "default"
+    },
+    {
+      "label": "KJV (American accent; verse-by-verse)",
+      "module": "KJV",
+      "repo": "accordbible/MP3-AmericanAccent-KJV",
+      "folder": "default"
+    },
+    {
+      "label": "KJV (British accent; verse-by-verse)",
+      "module": "KJV",
+      "repo": "accordbible/MP3-BritishAccent-KJV",
+      "folder": "default"
+    },
+    {
+      "label": "LEB (American accent; verse-by-verse)",
+      "module": "LEB",
+      "repo": "accordbible/MP3-AmericanAccent-LEB",
+      "folder": "default"
+    },
+    {
+      "label": "LEB (British accent; verse-by-verse)",
+      "module": "LEB",
+      "repo": "accordbible/MP3-BritishAccent-LEB",
+      "folder": "default"
+    },
+    {
+      "label": "NET (American accent; verse-by-verse)",
+      "module": "NET",
+      "repo": "accordbible/MP3-AmericanAccent-NET",
+      "folder": "default"
+    },
+    {
+      "label": "NET (British accent; verse-by-verse)",
+      "module": "NET",
+      "repo": "accordbible/MP3-BritishAccent-NET",
+      "folder": "default"
+    },
+    {
+      "label": "ULT (American accent; verse-by-verse)",
+      "module": "ULT",
+      "repo": "accordbible/MP3-AmericanAccent-ULT",
+      "folder": "default"
+    },
+    {
+      "label": "ULT (British accent; verse-by-verse)",
+      "module": "ULT",
+      "repo": "accordbible/MP3-BritishAccent-ULT",
+      "folder": "default"
+    },
+    {
+      "label": "UST (American accent; verse-by-verse)",
+      "module": "UST",
+      "repo": "accordbible/MP3-AmericanAccent-UST",
+      "folder": "default"
+    },
+    {
+      "label": "UST (British accent; verse-by-verse)",
+      "module": "UST",
+      "repo": "accordbible/MP3-BritishAccent-UST",
+      "folder": "default"
+    },
+    {
+      "label": "WEB (American accent; verse-by-verse)",
+      "module": "WEB",
+      "repo": "accordbible/MP3-AmericanAccent-WEB",
+      "folder": "default"
+    },
+    {
+      "label": "WEB (British accent; verse-by-verse)",
+      "module": "WEB",
+      "repo": "accordbible/MP3-BritishAccent-WEB",
+      "folder": "default"
+    }
+  ]
+}
