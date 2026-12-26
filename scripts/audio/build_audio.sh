@@ -40,7 +40,7 @@ SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
 # shellcheck source=phonon-mp3.sh
 source "$SCRIPT_DIR/phonon-mp3.sh"
 
-VOICE="${VOICE:-Edwin}"
+VOICE="${VOICE:-Easton}"
 WORKERS="${WORKERS:-3}"
 RETRY="${RETRY:-2}"
 TTS_TIMEOUT="${TTS_TIMEOUT:-180}"
